@@ -1,0 +1,1 @@
+{"name":"nova-brandhackathon","version":"3.0.0","private":true,"scripts":{"build":"node build.mjs","start":"node server.mjs"},"engines":{"node":">=18"}}
